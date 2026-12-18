@@ -1,4 +1,6 @@
-# library-coursework-db
+<img width="1281" height="239" alt="image" src="https://github.com/user-attachments/assets/38e3bb55-2540-4421-a350-a07c2b0422df" />
+
+# Library Coursework DataBase
 
 Курсова робота з баз даних: система управління бібліотекою.
 
